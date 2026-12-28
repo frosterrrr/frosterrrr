@@ -20,11 +20,9 @@
 
 **X / Twitter**: [FrosterLeaks](https://x.com/FrosterLeaks)
 
-**Discord Server**: [Froster's Community](https://discord.com/invite/dPChVvEsef)
+**Fortnite Tracker**: [The Fortnite Post](https://fortnitepost.com)
 
-**Fortnite Tracking Site**: [Frostler](https://frostler.pages.dev)
-
-**Froster's Board**: [Froster's Board](https://frostersboard.pages.dev)
+**Froster's Socials**: [Froster's Socials](https://froster.fortnitepost.com)
 
 ---
 
