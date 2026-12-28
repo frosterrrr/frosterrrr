@@ -1,7 +1,7 @@
 <div align="center">
   <h1>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40" alt="👋" /> 
-    Hi, I'm frosterrrr
+    Hi, I'm Froster
   </h1>
 
 ---
