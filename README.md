@@ -16,6 +16,9 @@
 
 ---
 
+Hi! I'm Froster from X. You might know me as a Fortnite leaker. I have worked on several projects, including [The Fortnite Post](https://fortnitepost.com] 
+---
+
 ### Social
 
 **X / Twitter**: [FrosterLeaks](https://x.com/FrosterLeaks)
